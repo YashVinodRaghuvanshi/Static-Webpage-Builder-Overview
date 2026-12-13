@@ -13,6 +13,62 @@ Instead of manually writing HTML, users can work with visual elements, edit thei
 The goal is to make basic webpage creation more accessible, intuitive, and efficient.
 
 ---
+
+## 🖼️ Application Screenshots
+
+Explore StaticWebpageBuilder through screenshots of its actual interface and supported features.
+
+### 1. Editor & Project Viewport
+
+The visual editor provides an interactive workspace where users can build and customize webpage layouts.
+
+![StaticWebpageBuilder Project Viewport](./Project%20Viewport.jpg)
+
+### 2. Adding HTML Elements
+
+Build webpage structures using supported HTML elements, including headings, paragraphs, and other semantic elements.
+
+![Adding HTML Elements](./Adding%20HTML.jpg)
+
+![Heading Elements H1 to H6](./Supports%20h1%20to%20h6.jpg)
+
+![Semantic HTML Tags](./Supports%20sementic%20tags.jpg)
+
+![Ordered and Unordered Lists](./Supports%20Ordered%20and%20Unordered%20List.jpg)
+
+![Line Breaks and Horizontal Rules](./Supports%20Br%20an%20Hr.jpg)
+
+### 3. CSS Styling & Customization
+
+Customize the appearance of webpage elements using visual styling properties.
+
+![CSS Properties - Margin Padding Border Radius Scale and Colors](./Supports%20css%20properties%20such%20as%20margin,%20padding,%20border%20radius,%20scale,%20background%20colour,%20border%20colour.jpg)
+
+![Border Properties and Border Styles](./Supports%20border%20properties%20ans%20boarder%20styles.jpg)
+
+### 4. Layer Management
+
+Organize webpage elements with layer reordering, deletion, and nesting using semantic tags.
+
+![Layer Reordering, Deletion and Nesting](./Supports%20layers%20reordering,%20delete%20and%20nesting%20with%20semantic%20tags.jpg)
+
+### 5. Image Customization
+
+Control how images fit within their containers using object-fit support.
+
+![Image Object Fit Support](./Supports%20object%20fit%20for%20image.jpg)
+
+### 6. Preview & Export
+
+Preview the generated HTML document and export your webpage as an `index.html` file.
+
+![HTML Document Preview](./Supports%20Review%20that%20html%20doc.jpg)
+
+![Export HTML as index.html](./Support%20export%20index.html%20file.jpg)
+
+---
+
+*All screenshots above are captured from the actual StaticWebpageBuilder application.*
 ## 👨‍💻 Project Ownership & Source Code
 
 This project was independently designed and developed by me, **Yash Vinod Raghuvanshi**.
