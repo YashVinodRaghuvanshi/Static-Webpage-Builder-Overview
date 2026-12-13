@@ -51,6 +51,7 @@ Customize the appearance of webpage elements using visual styling properties.
 Organize webpage elements with layer reordering, deletion, and nesting using semantic tags.
 
 ![Layer Reordering, Deletion and Nesting](./Supports%20layers%20reordering,%20delete%20and%20nesting%20with%20semantic%20tags.jpg)
+![Delete Node Support](./Supports%20delete%20node.jpg)
 
 ### 5. Image Customization
 
