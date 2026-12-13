@@ -146,54 +146,6 @@ No need to manually write every HTML element.
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-Make sure you have the following installed:
-
-- [Node.js](https://nodejs.org/)
-- npm
-- Git
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YashVinodRaghuvanshi/StaticWebpageBuilder.git
-```
-
-### 2. Navigate to the project
-
-```bash
-cd StaticWebpageBuilder
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the development server
-
-```bash
-npm run dev
-```
-
-### 5. Build for production
-
-```bash
-npm run build
-```
-
-### 6. Preview the production build
-
-```bash
-npm run preview
-```
-
----
-
 ## 📁 Project Structure
 
 ```text
